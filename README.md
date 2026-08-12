@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I'm Reid 👋
 
-<!--
-**racuthbertson101/racuthbertson101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a sophomore at **Auburn University** studying **Industrial & Systems Engineering**.
 
-Here are some ideas to get you started:
+I'm interested in **operations, data, optimization, and engineering applications**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently expanding my programming and database skills, particularly in **Python and SQL**.
+
+### 🎓 About Me
+
+* 🏫 Auburn University
+* 📚 Industrial & Systems Engineering
+* 🌎 Auburn, Alabama
+* 📊 Microsoft Excel certified
+* 🧩 SolidWorks certified
+
+Thanks for stopping by!
